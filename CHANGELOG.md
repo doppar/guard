@@ -1,5 +1,14 @@
 # Release Notes
 
+## v4.0.1 - 2026-12-23
+
+### What's Changed
+
+* ci: test on PHP 8.6 by [@techmahedy](https://github.com/techmahedy) in https://github.com/doppar/guard/pull/11
+* Register the launcher for package discovery by [@techmahedy](https://github.com/techmahedy) in https://github.com/doppar/guard/pull/12
+
+**Full Changelog**: https://github.com/doppar/guard/compare/4.0.0...v4.0.1
+
 ## 4.0.0 - 2026-09-16
 
 ### What's Changed
